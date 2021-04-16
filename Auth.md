@@ -7,3 +7,5 @@ request.getAccessToken(); // get access token
 request.getClientToken(); // get client token
 request.getProfile(); // get player profile (read Profile)
 ```
+
+Analog: https://authserver.mojang.com/authenticate
