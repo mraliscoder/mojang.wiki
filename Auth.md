@@ -1,5 +1,3 @@
-# Auth
-
 That's simple:
 ```java
 AuthRequest request = MojangAuth.authenticate("example@example.com", "password"); // This will generate Client Token & return AuthRequest on success and APIException if there's an error.
