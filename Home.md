@@ -1,4 +1,4 @@
-### Welcome to the mojang wiki!
+### Welcome to the Mojang API wiki!
 * Auth
   * [Auth via Mojang](https://github.com/dpkgsoft/mojang/wiki/Auth)
   * [Refresh AccessToken](https://github.com/dpkgsoft/mojang/wiki/Refresh)
