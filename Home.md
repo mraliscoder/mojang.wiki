@@ -10,4 +10,5 @@
   * [Get name history](https://github.com/dpkgsoft/mojang/wiki/Get-name-history)
   * [Get textures](https://github.com/dpkgsoft/mojang/wiki/Get-textures)
   * [Get profiles](https://github.com/dpkgsoft/mojang/wiki/Get-profiles)
+  * [Get profile by UUID](https://github.com/dpkgsoft/mojang/wiki/Get-Profile-By-UUID)
 * [Profile class](https://github.com/dpkgsoft/mojang/wiki/Profile-class)
